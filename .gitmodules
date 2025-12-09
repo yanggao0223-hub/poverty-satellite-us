@@ -1,0 +1,3 @@
+[submodule "src_original/predicting-poverty"]
+	path = src_original/predicting-poverty
+	url = https://github.com/nealjean/predicting-poverty
